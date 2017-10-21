@@ -1,1 +1,1 @@
-[小白健康 - javascript 代码编写规范](js code standard)
+[小白健康 - javascript 代码编写规范](js-code-standard)
