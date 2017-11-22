@@ -83,4 +83,4 @@ https://github.com/sibbay-ai/public
 ### 其他建议
 
 - 勿通过标签指派人员，与人员相关的 issue, 通过 assignees 来指派
-- 勿通过标签描述工作内容，而应创建里程碑来管理；参考《里程碑规范》
+- 勿通过标签描述工作内容，而应创建里程碑来管理；参考[《里程碑规范》](milestones specification)
