@@ -1,5 +1,6 @@
 ## ICP 体系
 
+- [ICP 贡献计量方法](pay-for-icp)
 - [里程碑规范](milestones-specification)
 - [标签规范](labels-specification)
 
