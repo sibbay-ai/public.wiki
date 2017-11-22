@@ -34,10 +34,10 @@
 
 - issue 需要正确放入里程碑，参考[《里程碑规范》](milestones-specification)
 
-- 开发者可以通过 github 提交 pull request 来尝试处理这些 issue.  
-  pull request 包含的 commit 需要按照以下方式命名：
-  bug 修改类：`fix #<issue 编号> , <描述信息>`  
-  开发工作类：`for #<issue 编号> , <描述信息>`
+- 开发者可以通过 github 提交 pull request 来尝试处理这些 issue.    
+  pull request 包含的 commit 需要按照以下方式命名：  
+  bug 修改类：`fix #<issue 编号> , <描述信息>`    
+  开发工作类：`for #<issue 编号> , <描述信息>`  
 
 - 所有带有 ICP 工作量标记的 issue, 必须通过提交 pull request 的方式验收；  
   一些工作如需求分析，调研，文档撰写，需要整理相关内容到工程的 wiki 后，修改代码中 README 文件，并进行 pull request 提交；
