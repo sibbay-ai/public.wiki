@@ -1,5 +1,6 @@
 ## ICP 体系
 
+- [里程碑规范](milestones-specification)
 - [标签规范](labels-specification)
 
 ## 小白开发者周报
