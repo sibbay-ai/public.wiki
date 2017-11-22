@@ -16,7 +16,10 @@ https://github.com/sibbay-ai/public
 #### ICP 体系标签
 
 `??? D` - 当对一个新提出的 issue, 无法准确预估其工作量时，可由 committer 标记此标签；  
+
 `ICP 已统计` - 当一个已经 close 的 issue, 其 ICP 贡献已被统计时，由 committer 标记此标签；  
+
 `size: xx` - 此类标签用于标记 ICP 贡献，`xx` 可为 0.1, 0.2, …… 1, 2 …… 等数值；  
+
 `codetree-epic` - codetree 管理工具的保留标签，用于声明一个 epic 类型的 issue；  
 
