@@ -1,7 +1,18 @@
 ## 2018年1月  
 
-| github 账号| size | 标准| 合计金额 | token | icp issue列表| 发放链接 |
+| github 账号| size | 标准| 合计金额 | token | icp issue列表| 发放链接|
 |---|---|---|---|---|---|---|
-| @ben7th | 1| 700 |700|-|-| [码市](https://mart.coding.net/p/12450)|
-| @sinchb | 0.5 | 700|350|-|-| [猪八戒](https://mart.coding.net/p/12450)|
-| @fushang318 | 10 | 700|7000|-|-| [猪八戒](https://mart.coding.net/p/12450)|
+| @ben7th | 4| 700 |2800|-|-| [码市](https://mart.coding.net/p/10504)|
+| @Yidadaa | 3.2| 500 |1600|-|-| [码市](https://mart.coding.net/p/12715)|
+| @lixinxuan | 1.2| 500 |600|-|-| [码市](https://mart.coding.net/p/12717)|
+| @sinchb | 6.6 | 700|4620|-|-| [码市](https://mart.coding.net/p/12723)|
+| @ax003d | 7.1 | 500|3550|-|-| [码市](https://mart.coding.net/p/11618)|
+| @wb14123 | 5.9 | 500|2950|-|-| [码市](https://mart.coding.net/p/10684)|
+| @fushang318 | 12.9 | 700|9030|-|-| [码市](https://mart.coding.net/p/12778)|
+| @NiuShy | 6.5 | 500|3250|-|-| [码市](https://mart.coding.net/p/10728)|
+| @bqx619 | 2.1 | 500|1050|-|-| [码市](https://mart.coding.net/p/11451)|
+| @pimgeek | 3.5 | 500|1750|-|-| [码市](https://mart.coding.net/p/12780)|
+| @alisahuxu | 4.8 | 500|2400|-|-| [码市](https://mart.coding.net/p/12573)|
+| @fangrongxaing | 2.2 | 300|660|-|-| [猪八戒](http://task.zbj.com/12784918)|
+| @fazhen | 3.1 | 500|1550|-|-| [码市](https://mart.coding.net/p/12595)|
+| @shero3 | 4 | 500|2000|-|-| [码市](https://mart.coding.net/p/12598)|
