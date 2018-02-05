@@ -16,3 +16,4 @@
 | @fangrongxaing | 2.2 | 300|660|-|-| [猪八戒](http://task.zbj.com/12784918)|
 | @fazhen | 3.1 | 500|1550|-|-| [码市](https://mart.coding.net/p/12595)|
 | @shero3 | 4 | 500|2000|-|-| [码市](https://mart.coding.net/p/12598)|
+| 医学软文 | 3 | 150|450|-|-| [猪八戒](http://task.zbj.com/12805087/)|
