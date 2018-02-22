@@ -1,3 +1,21 @@
+## 2018年2月  
+
+| github 账号| size | 标准| 合计金额 | token | icp issue列表| 发放链接|
+|---|---|---|---|---|---|---|
+| @ben7th | 5| 700 |3500|-|-| [码市](https://mart.coding.net/p/10504)|
+| @Yidadaa | 2.1| 500 |1050|-|-| [码市](https://mart.coding.net/p/12715)|
+| @lixinxuan | 6.5| 500 |3250|-|-| [码市](https://mart.coding.net/p/12717)|
+| @sinchb | 0.5 | 700|350|-|-| [码市](https://mart.coding.net/p/12723)|
+| @ax003d | 4.5 | 500|2250|-|-| [码市](https://mart.coding.net/p/11618)|
+| @fushang318 | 11.9 | 700|8330|-|-| [码市](https://mart.coding.net/p/12778)|
+| @bqx619 | 3.5 | 500|1750|-|-| [码市](https://mart.coding.net/p/11451)|
+| @alisahuxu | 1.5 | 500|750|-|-| [码市](https://mart.coding.net/p/12573)|
+| @fangrongxaing | 10 | 300|3000|-|-| [猪八戒](http://task.zbj.com/12927638 )|
+| @fazhen | 7 | 500|3500|-|-| [码市](https://mart.coding.net/p/12595)|
+| @shero3 | 2.1 | 500|1050|-|-| [码市](https://mart.coding.net/p/12598)|
+| 医学软文 | 9 | |1490|-|-| [猪八戒](http://task.zbj.com/12924672/)|
+
+
 ## 2018年1月  
 
 | github 账号| size | 标准| 合计金额 | token | icp issue列表| 发放链接|
@@ -18,19 +36,3 @@
 | @shero3 | 4 | 500|2000|-|-| [码市](https://mart.coding.net/p/12598)|
 | 医学软文 | 3 | 150|450|-|-| [猪八戒](http://task.zbj.com/12805087/)|
 
-## 2018年2月  
-
-| github 账号| size | 标准| 合计金额 | token | icp issue列表| 发放链接|
-|---|---|---|---|---|---|---|
-| @ben7th | 5| 700 |3500|-|-| [码市](https://mart.coding.net/p/10504)|
-| @Yidadaa | 2.1| 500 |1050|-|-| [码市](https://mart.coding.net/p/12715)|
-| @lixinxuan | 6.5| 500 |3250|-|-| [码市](https://mart.coding.net/p/12717)|
-| @sinchb | 0.5 | 700|350|-|-| [码市](https://mart.coding.net/p/12723)|
-| @ax003d | 4.5 | 500|2250|-|-| [码市](https://mart.coding.net/p/11618)|
-| @fushang318 | 11.9 | 700|8330|-|-| [码市](https://mart.coding.net/p/12778)|
-| @bqx619 | 3.5 | 500|1750|-|-| [码市](https://mart.coding.net/p/11451)|
-| @alisahuxu | 1.5 | 500|750|-|-| [码市](https://mart.coding.net/p/12573)|
-| @fangrongxaing | 10 | 300|3000|-|-| [猪八戒](http://task.zbj.com/12927638 )|
-| @fazhen | 7 | 500|3500|-|-| [码市](https://mart.coding.net/p/12595)|
-| @shero3 | 2.1 | 500|1050|-|-| [码市](https://mart.coding.net/p/12598)|
-| 医学软文 | 9 | |1490|-|-| [猪八戒](http://task.zbj.com/12924672/)|
