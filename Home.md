@@ -3,6 +3,7 @@
 - [ICP 贡献计量方法](pay-for-icp)
 - [里程碑规范](milestones-specification)
 - [标签规范](labels-specification)
+- [ICP 认证流程申请 issue 格式](icp-approve-issue-template)
 
 ## 小白开发者周报
 
