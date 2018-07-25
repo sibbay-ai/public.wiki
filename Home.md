@@ -6,7 +6,7 @@
 - [ICP 认证流程申请 issue 格式](icp-approve-issue-template)
 
 ## 小白健康众合社区月报
-- [小白健康众合社区月报](sibbay_month)
+- [小白健康众合社区月报](小白健康众合社区月报)
 
 ## 小白开发者周报
 
